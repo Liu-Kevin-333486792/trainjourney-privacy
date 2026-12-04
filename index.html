@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 火车旅途</title>
+<style>
+  :root{
+    --ink:#22303b; --muted:#5d6b76; --line:#e4ddcf; --paper:#f5f1e8;
+    --card:#ffffff; --brand:#14202b; --accent:#2f6f8f; --code-bg:#eef2f4;
+  }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Segoe UI","Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",system-ui,-apple-system,Arial,sans-serif;
+    line-height:1.75; font-size:16px;
+  }
+  header.site{
+    position:sticky; top:0; z-index:10; background:var(--brand); color:#eef4f7;
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:12px 20px; flex-wrap:wrap;
+  }
+  header.site .brand{ font-weight:600; letter-spacing:.5px; font-size:15px; }
+  header.site .brand small{ color:#9fb4c0; font-weight:400; margin-left:8px; }
+  .lang-switch{ display:inline-flex; border:1px solid #3a5160; border-radius:999px; overflow:hidden; }
+  .lang-switch button{
+    appearance:none; border:0; background:transparent; color:#cdd9e0; cursor:pointer;
+    padding:6px 16px; font-size:13px; line-height:1.4; font-family:inherit;
+  }
+  .lang-switch button.active{ background:#eef4f7; color:var(--brand); font-weight:600; }
+  main{ max-width:840px; margin:0 auto; padding:32px 20px 56px; }
+  article.card{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:clamp(22px,4vw,44px); box-shadow:0 10px 30px rgba(20,32,43,.06);
+  }
+  h1{ font-size:clamp(24px,4vw,32px); margin:0 0 14px; letter-spacing:.5px; }
+  .meta{ color:var(--muted); font-size:14px; border-bottom:1px solid var(--line); padding-bottom:16px; margin-bottom:8px; }
+  .meta p{ margin:4px 0; }
+  h2{ font-size:19px; margin:30px 0 10px; padding-left:11px; border-left:4px solid var(--accent); }
+  p{ margin:10px 0; }
+  strong{ color:#16222c; }
+  code{
+    font-family:Consolas,"Cascadia Mono","SFMono-Regular",Menlo,monospace;
+    background:var(--code-bg); padding:2px 6px; border-radius:5px; font-size:.88em;
+    word-break:break-all; overflow-wrap:anywhere;
+  }
+  ul,ol{ padding-left:24px; }
+  li{ margin:8px 0; }
+  table{ border-collapse:collapse; width:100%; margin:14px 0; font-size:15px; display:block; overflow-x:auto; }
+  th,td{ border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top; }
+  th{ background:#f1ece2; font-weight:600; white-space:nowrap; }
+  a{ color:var(--accent); }
+  hr{ border:0; border-top:1px solid var(--line); margin:26px 0; }
+  footer.foot{ max-width:840px; margin:0 auto; padding:0 20px 40px; color:var(--muted); font-size:13px; text-align:center; }
+  [hidden]{ display:none !important; }
+  @media (max-width:560px){
+    body{ font-size:15px; }
+    header.site{ padding:10px 14px; }
+    header.site .brand small{ display:none; }
+    main{ padding:20px 12px 40px; }
+    article.card{ border-radius:10px; }
+  }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="brand">火车旅途动态壁纸 <small>Train Journey Live Wallpaper</small></div>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button id="btn-zh" type="button" onclick="setLang('zh')"><span>简体中文</span></button>
+    <button id="btn-en" type="button" onclick="setLang('en')"><span>English</span></button>
+  </div>
+</header>
+
+<main>
+  <!-- ================= 中文 ================= -->
+  <article class="card" id="view-zh" lang="zh-CN">
+    <h1>隐私政策</h1>
+    <div class="meta">
+      <p><strong>适用产品：</strong>火车旅途动态壁纸软件</p>
+      <p><strong>版本：</strong>V1.1</p>
+      <p><strong>生效日期：</strong>2026年12月3日</p>
+    </div>
+
+    <h2>一、我们收集什么</h2>
+    <p><strong>我们不收集任何个人信息。</strong></p>
+    <p>本软件不要求注册、不要求登录、不申请账号，也不读取你的姓名、电话、邮箱、位置、通讯录、照片或任何可识别个人身份的信息。</p>
+
+    <h2>二、本软件是否联网</h2>
+    <p><strong>不联网。</strong></p>
+    <p>当前版本的程序导入模块中不含 <code>ws2_32.dll</code>、<code>wsock32.dll</code>、<code>winhttp.dll</code>、<code>wininet.dll</code>、<code>urlmon.dll</code>、<code>dnsapi.dll</code> 等任何网络通信组件，也不包含 HTTP 客户端或套接字调用。这意味着程序本身不具备主动建立网络连接的能力。</p>
+    <p>软件的全部运行依赖都已随安装包分发，不需要联网下载素材、不需要联网校验授权、不包含任何统计 SDK、广告 SDK 或崩溃上报组件。</p>
+
+    <h2>三、本地保存的数据</h2>
+    <p>软件会在你的电脑上保存以下数据，<strong>均不离开本机</strong>：</p>
+    <ol>
+      <li><strong>配置项</strong>：帧率档位、缩放比例、主音量、是否静音、后台优化开关、壁纸选择及开机自启状态等，保存在当前用户注册表项 <code>HKEY_CURRENT_USER\Software\NativeWallpaper</code>（开机自启命令另位于系统启动项），用于下次启动时恢复设置。</li>
+      <li><strong>静态壁纸缓存</strong>：当你选择本地图片作为静态壁纸时，软件会在本地数据目录（免安装版通常为 <code>%LOCALAPPDATA%\NativeWallpaper\static</code>，商店版由系统重定向到应用自身数据目录）生成转码位图与预览图；仅保留当前使用的一对文件，旧缓存会自动清理。该图片不会被上传或分享。</li>
+      <li><strong>运行日志</strong>：用于排查启动失败、桌面层挂载异常等问题，仅包含时间戳与运行状态文字，不包含任何个人信息。商店版保存在 <code>%LOCALAPPDATA%\TrainJourney\logs\</code>（系统会把它重定向进应用自己的数据目录）；免安装版保存在程序所在目录。日志超过 2 MB 自动轮转，最多保留两份备份。</li>
+    </ol>
+    <p>商店版卸载时由系统清除其应用数据及相关注册表项；免安装版删除程序文件后，可手动删除上述注册表项与 <code>%LOCALAPPDATA%\NativeWallpaper</code> 目录。你主动选择的原始图片不会被软件删除。</p>
+
+    <h2>四、第三方组件</h2>
+    <p>软件内置以下开源组件，均为本地运行的代码库，不涉及任何数据传输：</p>
+    <table>
+      <thead><tr><th>组件</th><th>用途</th><th>许可</th></tr></thead>
+      <tbody>
+        <tr><td>Lua 5.4</td><td>业务脚本引擎</td><td>MIT</td></tr>
+        <tr><td>miniaudio</td><td>音频播放</td><td>MIT-0</td></tr>
+        <tr><td>NanoVG</td><td>矢量绘制</td><td>zlib</td></tr>
+        <tr><td>stb_vorbis</td><td>OGG 解码</td><td>MIT</td></tr>
+      </tbody>
+    </table>
+    <p>完整许可证文本随安装包分发于 <code>licenses</code> 目录。</p>
+
+    <h2>五、儿童隐私</h2>
+    <p>本软件不收集任何用户数据，因此不涉及儿童个人信息的收集与处理。软件内容为风景画面，适合所有年龄段。</p>
+
+    <h2>六、政策变更</h2>
+    <p>若未来版本新增需要联网或收集数据的功能，我们会在本页面更新政策内容并注明生效日期，同时在软件更新说明中告知。未在本政策中声明的数据收集行为，我们不会实施。</p>
+
+    <h2>七、联系我们</h2>
+    <p>如对本政策有任何疑问，请联系：</p>
+    <ul>
+      <li>邮箱：<a href="mailto:trainjourney@163.com">trainjourney@163.com</a></li>
+      <li>开发者：火车旅途官方开发团队</li>
+    </ul>
+  </article>
+
+  <!-- ================= English ================= -->
+  <article class="card" id="view-en" lang="en-US" hidden>
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <p><strong>Applies to:</strong> Train Journey live wallpaper</p>
+      <p><strong>Version:</strong> V1.1</p>
+      <p><strong>Effective date:</strong> December 3, 2026</p>
+    </div>
+
+    <h2>1. What we collect</h2>
+    <p><strong>We do not collect any personal information.</strong></p>
+    <p>This software does not require registration, sign-in, or an account. It does not access your name, phone number, email address, location, contacts, photos, or any other personally identifiable information.</p>
+
+    <h2>2. Does the software connect to the internet?</h2>
+    <p><strong>No.</strong></p>
+    <p>In the current version, the program's import table does not contain any network communication components such as <code>ws2_32.dll</code>, <code>wsock32.dll</code>, <code>winhttp.dll</code>, <code>wininet.dll</code>, <code>urlmon.dll</code>, or <code>dnsapi.dll</code>, and it contains no HTTP client or socket calls. This means the program itself is not capable of initiating a network connection.</p>
+    <p>All runtime dependencies are distributed with the installation package. The software does not download assets, validate licenses online, or include any analytics SDK, advertising SDK, or crash-reporting component.</p>
+
+    <h2>3. Data stored locally</h2>
+    <p>The software stores the following data on your computer, and <strong>none of it leaves the local device</strong>:</p>
+    <ol>
+      <li><strong>Configuration</strong>: frame-rate limit, scaling, master volume, mute state, background optimization settings, wallpaper selection, startup state, and similar preferences. These are stored in the current user's registry key <code>HKEY_CURRENT_USER\Software\NativeWallpaper</code> (the startup command is also placed in the system Run key) and are used to restore your settings on the next launch.</li>
+      <li><strong>Static wallpaper cache</strong>: when you choose a local image as the static wallpaper, the software creates a transcoded bitmap and preview in a local data folder (typically <code>%LOCALAPPDATA%\NativeWallpaper\static</code> for the portable version; for the Store version Windows redirects this into the app's own data folder). Only the currently used pair of files is kept, and older cache files are removed automatically. The image is not uploaded or shared.</li>
+      <li><strong>Runtime logs</strong>: used to diagnose startup failures and desktop-layer mounting problems. Logs contain only timestamps and status text, with no personal information. For the Microsoft Store version, logs are stored in <code>%LOCALAPPDATA%\TrainJourney\logs\</code> (Windows redirects this into the app's own data directory). For the portable version, logs are stored in the program directory. Logs rotate automatically after 2 MB, with at most two backup files.</li>
+    </ol>
+    <p>For the Store version, uninstalling removes the app data and related registry entries through Windows. For the portable version, after deleting the program files you may manually remove the registry key and the <code>%LOCALAPPDATA%\NativeWallpaper</code> folder. The original images you select are never deleted by the software.</p>
+
+    <h2>4. Third-party components</h2>
+    <p>The software includes the following open-source components. They are all local code libraries and do not involve any data transmission:</p>
+    <table>
+      <thead><tr><th>Component</th><th>Purpose</th><th>License</th></tr></thead>
+      <tbody>
+        <tr><td>Lua 5.4</td><td>Scripting engine</td><td>MIT</td></tr>
+        <tr><td>miniaudio</td><td>Audio playback</td><td>MIT-0</td></tr>
+        <tr><td>NanoVG</td><td>Vector drawing</td><td>zlib</td></tr>
+        <tr><td>stb_vorbis</td><td>OGG decoding</td><td>MIT</td></tr>
+      </tbody>
+    </table>
+    <p>The full license texts are distributed with the installation package in the <code>licenses</code> directory.</p>
+
+    <h2>5. Children's privacy</h2>
+    <p>The software does not collect any user data, so it does not involve the collection or processing of children's personal information. The content consists of scenery and is suitable for all ages.</p>
+
+    <h2>6. Changes to this policy</h2>
+    <p>If a future version adds features that require internet access or data collection, we will update this policy, state the effective date, and describe the change in the software update notes. We will not engage in data collection that is not disclosed in this policy.</p>
+
+    <h2>7. Contact us</h2>
+    <p>If you have any questions about this policy, please contact:</p>
+    <ul>
+      <li>Email: <a href="mailto:trainjourney@163.com">trainjourney@163.com</a></li>
+      <li>Developer: TrainJourney Official Development Team</li>
+    </ul>
+  </article>
+</main>
+
+<footer class="foot">
+  <p>火车旅途动态壁纸软件 · 隐私政策 V1.1（2026-12-03）· 本页与应用内文本一致</p>
+</footer>
+
+<script>
+  function setLang(l){
+    var zh = document.getElementById('view-zh');
+    var en = document.getElementById('view-en');
+    var bz = document.getElementById('btn-zh');
+    var be = document.getElementById('btn-en');
+    var isZh = (l === 'zh');
+    zh.hidden = !isZh;
+    en.hidden = isZh;
+    bz.classList.toggle('active', isZh);
+    be.classList.toggle('active', !isZh);
+    document.documentElement.lang = isZh ? 'zh-CN' : 'en-US';
+    document.title = isZh ? '隐私政策 · 火车旅途' : 'Privacy Policy · Train Journey';
+    try { history.replaceState(null, '', '#' + l); } catch(e) {}
+  }
+  (function(){
+    var lang = 'zh';
+    try {
+      var h = (location.hash || '').replace('#','').toLowerCase();
+      if (h === 'en' || h === 'zh') { lang = h; }
+      else if (navigator.language && navigator.language.toLowerCase().indexOf('zh') !== 0) { lang = 'en'; }
+    } catch(e) {}
+    setLang(lang);
+  })();
+</script>
+</body>
+</html>
